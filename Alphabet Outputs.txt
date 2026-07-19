@@ -1,0 +1,180 @@
+D:\pattern\Alphabet>java A
+    *
+  *   *
+* * * * *
+*       *
+*       *
+
+D:\pattern\Alphabet>java B
+* * * * *
+  *     *
+  * * * *
+  *     *
+* * * * *
+
+D:\pattern\Alphabet>java C
+* * * * *
+*
+*
+*
+* * * * *
+
+D:\pattern\Alphabet>java D
+* * * * *
+  *     *
+  *     *
+  *     *
+* * * * *
+
+D:\pattern\Alphabet>java E
+* * * * *
+*
+* * * * *
+*
+* * * * *
+
+D:\pattern\Alphabet>java F
+* * * * *
+*
+* * * * *
+*
+*
+
+D:\pattern\Alphabet>java G
+* * * * *
+*
+*   * * *
+*       *
+* * * * *
+
+D:\pattern\Alphabet>java H
+*       *
+*       *
+* * * * *
+*       *
+*       *
+
+D:\pattern\Alphabet>java I
+* * * * *
+    *
+    *
+    *
+* * * * *
+
+D:\pattern\Alphabet>java J
+* * * * *
+    *
+    *
+*   *
+* * *
+
+D:\pattern\Alphabet>java K
+*   *
+* *
+*
+* *
+*   *
+
+D:\pattern\Alphabet>java L
+*
+*
+*
+*
+* * * * *
+D:\pattern\Alphabet>java M
+*       *
+* *   * *
+*   *   *
+*       *
+*       *
+
+D:\pattern\Alphabet>java N
+*       *
+* *     *
+*   *   *
+*     * *
+*       *
+
+D:\pattern\Alphabet>java O
+* * * * *
+*       *
+*       *
+*       *
+* * * * *
+
+D:\pattern\Alphabet>java P
+* * * * *
+*       *
+* * * * *
+*
+*
+
+D:\pattern\Alphabet>java Q
+* * * *
+*     *
+*   * *
+* * * *
+        *
+	
+D:\pattern\Alphabet>java R
+* * * * *
+*       *
+* * * * *
+* *
+*   *
+
+D:\pattern\Alphabet>java S
+* * * * *
+*
+* * * * *
+        *
+* * * * *
+
+D:\pattern\Alphabet>java T
+* * * * *
+    *
+    *
+    *
+    *
+
+D:\pattern\Alphabet>java U
+*       *
+*       *
+*       *
+*       *
+* * * * *
+
+D:\pattern\Alphabet>java V
+*       *
+*       *
+*       *
+  *   *
+    *
+
+D:\pattern\Alphabet>java W
+*       *
+*       *
+*   *   *
+* *   * *
+*       *
+
+D:\pattern\Alphabet>java X
+*       *
+  *   *
+    *
+  *   *
+*       *
+
+D:\pattern\Alphabet>java Y
+*       *
+  *   *
+    *
+    *
+    *
+
+D:\pattern\Alphabet>java Z
+* * * * *
+      *
+    *
+  *
+* * * * *
